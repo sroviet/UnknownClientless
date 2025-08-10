@@ -1,0 +1,12 @@
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\bin\Release\Unknown Clientless.exe.config
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\obj\Release\Unknown Clientless.exe
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\obj\Release\Unknown Clientless.pdb
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\bin\Release\Unknown Clientless.exe
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\bin\Release\Unknown Clientless.pdb
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\bin\Release\SilkroadSecurityApi.dll
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\obj\Release\UnknownClientless.csprojResolveAssemblyReference.cache
+E:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\bin\Release\Unknown Clientless.exe.config
+E:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\obj\Release\Unknown Clientless.exe
+E:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\obj\Release\Unknown Clientless.pdb
+E:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\bin\Release\Unknown Clientless.exe
+E:\HB documentary\Programs and guards\UnknownClientless\UnknownClientless\bin\Release\Unknown Clientless.pdb

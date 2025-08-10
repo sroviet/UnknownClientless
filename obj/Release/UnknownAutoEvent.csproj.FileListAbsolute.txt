@@ -1,0 +1,21 @@
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\bin\Release\UnknownAutoEvent.exe.config
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\obj\Release\UnknownAutoEvent.csprojResolveAssemblyReference.cache
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\bin\Release\UnknownAutoEvent.exe
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\bin\Release\UnknownAutoEvent.pdb
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\bin\Release\DevComponents.DotNetBar.Design.dll
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\bin\Release\DevComponents.DotNetBar2.dll
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\bin\Release\DevComponents.Instrumentation.Design.dll
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\bin\Release\DevComponents.Instrumentation.dll
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\bin\Release\SilkroadSecurityApi.dll
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\obj\Release\UnknownAutoEvent.exe
+c:\users\rohyy\documents\visual studio 2013\Projects\UnknownAutoEvent\UnknownAutoEvent\obj\Release\UnknownAutoEvent.pdb
+D:\HB documentary\Programs and guards\UnknownAutoEvent\UnknownAutoEvent\bin\Release\Unknown Bot.exe.config
+D:\HB documentary\Programs and guards\UnknownAutoEvent\UnknownAutoEvent\bin\Release\Unknown Bot.exe
+D:\HB documentary\Programs and guards\UnknownAutoEvent\UnknownAutoEvent\bin\Release\Unknown Bot.pdb
+D:\HB documentary\Programs and guards\UnknownAutoEvent\UnknownAutoEvent\bin\Release\SilkroadSecurityApi.dll
+D:\HB documentary\Programs and guards\UnknownAutoEvent\UnknownAutoEvent\obj\Release\Unknown Bot.exe
+D:\HB documentary\Programs and guards\UnknownAutoEvent\UnknownAutoEvent\obj\Release\Unknown Bot.pdb
+D:\HB documentary\Programs and guards\UnknownAutoEvent\UnknownAutoEvent\obj\Release\UnknownAutoEvent.csprojResolveAssemblyReference.cache
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownAutoEvent\bin\Release\Unknown Bot.exe.config
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownAutoEvent\obj\Release\Unknown Bot.exe
+D:\HB documentary\Programs and guards\UnknownClientless\UnknownAutoEvent\obj\Release\Unknown Bot.pdb
